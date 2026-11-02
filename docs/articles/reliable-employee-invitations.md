@@ -1,6 +1,6 @@
 # Youssef Saoud: Building Reliable Employee Invitations with Spring Boot
 
-**By Youssef Saoud — Java Backend Developer**
+**By Youssef Saoud / Java Backend Developer**
 
 I’m Youssef Saoud, a Java backend developer. In Orqestra, my project and vendor management application, I implemented an employee invitation workflow using Spring Boot and PostgreSQL.
 
