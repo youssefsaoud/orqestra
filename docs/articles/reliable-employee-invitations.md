@@ -1,6 +1,8 @@
-# Building Reliable Employee Invitations with Spring Boot and PostgreSQL
+# Youssef Saoud: Building Reliable Employee Invitations with Spring Boot
 
 **By Youssef Saoud — Java Backend Developer**
+
+I’m Youssef Saoud, a Java backend developer. In Orqestra, my project and vendor management application, I implemented an employee invitation workflow using Spring Boot and PostgreSQL.
 
 An employee invitation looks simple: send a link, let someone choose a password, and create an account. The difficult questions appear when that flow stops behaving like a single successful request.
 
